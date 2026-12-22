@@ -1341,6 +1341,20 @@
         "DESCRIPTION": "View all the custom stats for custom leaderboards created in this server."
       }
     },
+    "SELF": {
+      "NAME": "self",
+      "DESCRIPTION": "-",
+      "DELETE_MESSAGE": {
+        "NAME": "delete-message",
+        "DESCRIPTION": "Removes a message you own from the starboard.",
+        "OPTIONS": {
+          "MESSAGE": {
+            "NAME": "message",
+            "DESCRIPTION": "A link to the message/starboard message you want to remove."
+          }
+        }
+      }
+    },
     "DISPLAYTIERS": {
       "NAME": "displaytiers",
       "DESCRIPTION": "Edit the list of cosmetic changes a starboard message can go through as it gets stars.",
